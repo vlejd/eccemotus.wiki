@@ -5,8 +5,8 @@ It can be used as a stand alone tool, as a library, or as a library integrated t
 
 ## As a tool on it's own
 You are provided with a command line console and a simple web server. Firs you need data in one of two formats:
-1. Plaso events serialized to json_line format (can be obtained by psort.py -o json_line).
-2. Plaso events at elasticsearch index. To load files like this, you need to specify an elasticsearch address and port as well as indices you want to query.  
+ 1. Plaso events serialized to json_line format (can be obtained by psort.py -o json_line).
+ 2. Plaso events at elasticsearch index. To load files like this, you need to specify an elasticsearch address and port as well as indices you want to query.  
 Then you can produce a graph. Graph is serialized to json in a not very memory friendly way, however this should not be a problem. Last think is to visualize the graph. Web interface does all those steps for you. In command line interface you need to generate a directory with all necessary javascript/html. This is done by render sub-command. Note that the render sub-command needs a graph not in json, but in pure javascript. Graph like this is created with --javascript flag.
 
 ## Integrated tool
